@@ -1,0 +1,4 @@
+@use '../abstracts/variables' as *;
+
+body { font-family: $font-base; background: $color-bg; color: $color-text; }
+h1, h2 { text-align: center; color: $color-primary; margin: 24px 0; }

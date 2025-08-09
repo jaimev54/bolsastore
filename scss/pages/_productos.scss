@@ -1,0 +1,50 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.productos {
+  padding: 20px;
+  background: $color-bg;
+
+  .listado {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    width: 100%;
+  }
+
+  .producto {
+    @include card;           /* ← en vez de @extend .card */
+    padding: 20px;
+    text-align: center;
+
+    &__img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 14px;
+    }
+
+    &__title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: $color-text;
+      margin: 6px 0 8px;
+    }
+
+    &__price {
+      color: $color-primary;
+      font-weight: 700;
+      margin: 0 0 14px;
+    }
+
+    .btn { @include button(); }
+  }
+}
+
+@media (min-width: 1400px) {
+  .productos .listado { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+}
+@media (max-width: 520px) {
+  .productos .producto__img { height: 190px; }
+}

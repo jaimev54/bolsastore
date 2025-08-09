@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nombre": "Bolsa Negra Elegante",
+    "precio": 49.99,
+    "imagen": "img/bolsa1.png"
+  },
+  {
+    "id": 2,
+    "nombre": "Bolsa Roja Casual",
+    "precio": 39.99,
+    "imagen": "img/bolsa2.png"
+  },
+  {
+    "id": 3,
+    "nombre": "Bolsa Beige de Mano",
+    "precio": 59.99,
+    "imagen": "img/bolsa3.png"
+  }
+]

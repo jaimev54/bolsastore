@@ -1,0 +1,4 @@
+@use '../abstracts/mixins' as *;
+.btn { @include button(); }
+.btn--muted { @include button(#6c757d); &:hover { background: #5a6268; } }
+.btn--icon { padding: 8px 12px; border-radius: 8px; }

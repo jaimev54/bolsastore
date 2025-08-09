@@ -1,0 +1,364 @@
+@charset "UTF-8";
+/* Reset mínimo */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font: inherit;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f8f9fa;
+  color: #333;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #c2185b;
+  margin: 24px 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+.section {
+  padding: 32px 0;
+}
+
+.text-center {
+  text-align: center !important;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.navbar {
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.navbar__inner {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+.navbar__brand {
+  font-weight: 800;
+  color: #c2185b;
+  text-decoration: none;
+}
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+.navbar__actions a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
+
+.badge-icon {
+  position: relative;
+  display: inline-block;
+}
+
+.badge-icon .count {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: #c2185b;
+  color: #fff;
+  border-radius: 999px;
+  font-size: 12px;
+  padding: 2px 6px;
+  line-height: 1;
+  min-width: 18px;
+  text-align: center;
+}
+
+.btn {
+  background: #c2185b;
+  color: #fff;
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+.btn:hover {
+  background: #a2154c;
+}
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn--muted {
+  background: #6c757d;
+  color: #fff;
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+.btn--muted:hover {
+  background: #a2154c;
+}
+.btn--muted:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.btn--muted:hover {
+  background: #5a6268;
+}
+
+.btn--icon {
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  padding: 20px;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.card__img {
+  width: 100%;
+  height: 220px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+
+.card__title {
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin: 6px 0 8px;
+}
+
+.card__price {
+  font-weight: 700;
+  margin: 0 0 14px;
+}
+
+.badge-icon {
+  position: relative;
+  display: inline-block;
+}
+
+.badge-icon .count {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: #c2185b;
+  color: #fff;
+  border-radius: 999px;
+  font-size: 12px;
+  padding: 2px 6px;
+  line-height: 1;
+}
+
+.productos {
+  padding: 20px;
+  background: #f8f9fa;
+}
+.productos .listado {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  width: 100%;
+}
+.productos .producto {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  /* ← en vez de @extend .card */
+  padding: 20px;
+  text-align: center;
+}
+.productos .producto:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+.productos .producto__img {
+  width: 100%;
+  height: 220px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+.productos .producto__title {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #333;
+  margin: 6px 0 8px;
+}
+.productos .producto__price {
+  color: #c2185b;
+  font-weight: 700;
+  margin: 0 0 14px;
+}
+.productos .producto .btn {
+  background: #c2185b;
+  color: #fff;
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+.productos .producto .btn:hover {
+  background: #a2154c;
+}
+.productos .producto .btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (min-width: 1400px) {
+  .productos .listado {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+}
+@media (max-width: 520px) {
+  .productos .producto__img {
+    height: 190px;
+  }
+}
+.m-0 {
+  margin: 0 !important;
+}
+
+.mt-1 {
+  margin-top: 4px !important;
+}
+
+.mt-2 {
+  margin-top: 8px !important;
+}
+
+.mt-3 {
+  margin-top: 16px !important;
+}
+
+.p-2 {
+  padding: 8px !important;
+}
+
+.p-3 {
+  padding: 16px !important;
+}
+
+.contacto {
+  padding: 24px;
+}
+.contacto h1 {
+  color: #c2185b;
+  margin-bottom: 16px;
+}
+.contacto .alert {
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin: 12px 0 20px;
+}
+.contacto .alert--success {
+  background: #e6f7ed;
+  color: #147a3d;
+  border: 1px solid #b8e1c9;
+}
+.contacto .alert--error {
+  background: #fdecec;
+  color: #b02a37;
+  border: 1px solid #f5b5b5;
+}
+.contacto .alert ul {
+  margin: 6px 0 0 18px;
+}
+.contacto__form {
+  width: 100%;
+  max-width: 900px;
+  margin-inline: auto;
+  padding-inline: 16px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.06);
+}
+.contacto__form .field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.contacto__form .field label {
+  font-weight: 700;
+  color: #333;
+}
+.contacto__form .field input, .contacto__form .field textarea {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font: inherit;
+  outline: none;
+}
+.contacto__form .field input:focus, .contacto__form .field textarea:focus {
+  border-color: #c2185b;
+  box-shadow: 0 0 0 3px rgba(194, 24, 91, 0.12);
+}
+.contacto__form .field--full {
+  grid-column: 1/-1;
+}
+.contacto__form .actions {
+  grid-column: 1/-1;
+  display: flex;
+  justify-content: flex-end;
+}
+@media (max-width: 700px) {
+  .contacto__form {
+    grid-template-columns: 1fr;
+  }
+}/*# sourceMappingURL=main.css.map */
